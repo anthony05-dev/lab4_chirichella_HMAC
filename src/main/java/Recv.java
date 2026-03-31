@@ -20,6 +20,7 @@ public class Recv {
         System.out.println("Waiting for messages...");
 
         DeliverCallback callback = (consumerTag, delivery) -> {
+            System.out.println("DEBUG: callback triggered"); // new
             String message = new String(delivery.getBody(), StandardCharsets.UTF_8);
             System.out.println("Received JSON: " + message);
 
@@ -41,7 +42,9 @@ public class Recv {
             }
         };
 
-        channel.basicConsume(QUEUE_NAME, true, callback, consumerTag -> { });
+        channel.basicConsume(QUEUE_NAME, true, callback, consumerTag ->  // new
+                System.out.println("Consumer cancelled: " + consumerTag));   // new
+        System.out.println("Consumer registered, waiting...");           // new
 
         // Keep alive
         Thread.currentThread().join();
