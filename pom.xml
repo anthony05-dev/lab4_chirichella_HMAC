@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.example</groupId>
-    <artifactId>javaRabbitMQ</artifactId>
+    <artifactId>lab4_chirichella</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -15,14 +15,19 @@
     </properties>
 
     <dependencies>
-        <!-- RabbitMQ client -->
+        <!-- RabbitMQ (from javaRabbitMQ repo) -->
         <dependency>
             <groupId>com.rabbitmq</groupId>
             <artifactId>amqp-client</artifactId>
             <version>5.20.0</version>
         </dependency>
 
-        <!-- Jackson JSON -->
+        <!-- Jackson JSON (from javaSerialization repo) -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-core</artifactId>
+            <version>2.13.1</version>
+        </dependency>
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
