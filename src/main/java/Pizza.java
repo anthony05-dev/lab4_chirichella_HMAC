@@ -1,8 +1,14 @@
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Represents a Pizza object.
+/** Project: Lab4
+ * Purpose Details: Pizza Maker
+ * Course: IST 242
+ * Author: Anthony Chirichella
+ * Date Developed: 3/31/26
+ * Last Date Changed: 3/31/26
+ * Rev: 4
+
  */
 public class Pizza {
 
@@ -72,7 +78,7 @@ public class Pizza {
 
         int toppingCount = toppings.size();
 
-        // first 2 toppings free
+    // first 2 toppings free
         int extraToppings = Math.max(0, toppingCount - 2);
 
         this.price = basePrice + extraToppings;

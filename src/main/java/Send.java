@@ -14,13 +14,13 @@ public class Send {
         ObjectMapper mapper = new ObjectMapper();
         String json = mapper.writeValueAsString(pizza);
 
-        // Save JSON locally
+        // save json
         mapper.writerWithDefaultPrettyPrinter().writeValue(new File("sent_pizza.json"), pizza);
         System.out.println("Saved JSON to sent_pizza.json");
 
         ConnectionFactory factory = new ConnectionFactory();
         factory.setHost("localhost");
-
+        // connection
         try (Connection connection = factory.newConnection();
              Channel channel = connection.createChannel()) {
 

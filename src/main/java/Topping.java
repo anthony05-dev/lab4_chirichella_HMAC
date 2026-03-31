@@ -1,6 +1,5 @@
-/**
- * Enum for pizza toppings.
- */
+ // enum for toppings
+
 public enum Topping {
     SAUSAGE,
     PEPPERONI,
