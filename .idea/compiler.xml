@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="javaRabbitMQ" />
+        <module name="lab4_chirichella" />
       </profile>
     </annotationProcessing>
   </component>
